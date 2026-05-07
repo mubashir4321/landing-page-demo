@@ -1,0 +1,4 @@
+{"timestamp":"00:00:02.829","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:22.678","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:25.807","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:04:45.059","source":"Server","level":"LOG","message":"✓ Compiled in 75ms"}
